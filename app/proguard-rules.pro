@@ -1,0 +1,8 @@
+-keepattributes Signature,*Annotation*
+-keep class retrofit2.** { *; }
+-keep class com.google.gson.** { *; }
+-keep class com.instantnews.app.data.model.** { *; }
+-keep @dagger.hilt.android.HiltAndroidApp class *
+-keep class * extends androidx.room.RoomDatabase
+-keep @androidx.room.Entity class *
+-keep class * extends androidx.work.CoroutineWorker { public <init>(...); }

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "59143603317",
+    "project_id": "instantnewsapp-a4402",
+    "storage_bucket": "instantnewsapp-a4402.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59143603317:android:cab624d2dbe0672c25643c",
+        "android_client_info": {
+          "package_name": "com.instantnews.newapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEWgA1iiMLD89kBiQ9YvBEQFWZe4TUb58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

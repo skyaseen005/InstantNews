@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment"
+    tools:ignore="ExtraText">
+
+    <fragment android:id="@+id/homeFragment"
+        android:name="com.instantnews.newapp.ui.home.HomeFragment"
+        android:label="Home"/>
+
+    <fragment android:id="@+id/categoriesFragment"
+        android:name="com.instantnews.newapp.ui.categories.CategoriesFragment"
+        android:label="Categories"/>
+
+    <fragment android:id="@+id/savedFragment"
+        android:name="com.instantnews.newapp.ui.saved.SavedFragment"
+        android:label="Saved"/>
+    <fragment android:id="@+id/ProfileFragment"
+        android:name= "com.instantnews.newapp.ui.Profile.ProfileFragment"
+        android:label="Saved"/>
+    }
+</navigation>

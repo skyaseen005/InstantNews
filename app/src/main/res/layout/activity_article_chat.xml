@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/bg_dark">
+
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="@color/bg_dark"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationIconTint="@color/text_primary"/>
+
+    <TextView android:id="@+id/tvArticleTitle"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp" android:paddingBottom="12dp"
+        android:textColor="@color/text_secondary" android:textSize="13sp"
+        android:maxLines="2" android:ellipsize="end"
+        android:background="@color/bg_card" android:padding="16dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvChat"
+        android:layout_width="match_parent" android:layout_height="0dp"
+        android:layout_weight="1" android:clipToPadding="false"
+        android:paddingHorizontal="16dp" android:paddingVertical="8dp"/>
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="6dp"
+        xmlns:app="http://schemas.android.com/apk/res-auto">
+
+        <com.google.android.flexbox.FlexboxLayout
+            android:id="@+id/chipSuggestions"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:flexDirection="row"
+            app:flexWrap="nowrap"/>
+
+    </HorizontalScrollView>
+
+    <ProgressBar android:id="@+id/progressChat"
+        android:layout_width="wrap_content" android:layout_height="24dp"
+        android:layout_marginStart="20dp" android:indeterminateTint="@color/purple"
+        android:visibility="gone"/>
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:padding="12dp" android:background="@color/bg_card2">
+        <EditText
+            android:id="@+id/etMessage"
+            android:layout_width="0dp"
+            android:layout_height="48dp" android:layout_weight="1"
+            android:hint="Ask about this article…"
+
+            android:textColor="@color/text_primary" android:textSize="15sp"
+            android:background="@drawable/bg_card_round" android:paddingHorizontal="14dp"
+            android:inputType="text" android:imeOptions="actionSend"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/btnSend"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:layout_marginStart="8dp" android:text="→"
+            android:textSize="18sp" android:textColor="@color/white"
+            app:backgroundTint="@color/purple" app:cornerRadius="14dp"
+            android:insetTop="0dp" android:insetBottom="0dp"/>
+    </LinearLayout>
+
+</LinearLayout>
